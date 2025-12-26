@@ -106,8 +106,8 @@ export default function Home() {
       {/* Footer (Simplified) */}
       <footer className="bg-background border-t py-12">
         <div className="container mx-auto px-4 text-center text-muted-foreground">
-          <div className="font-serif text-2xl font-bold text-foreground mb-4">TravelLink</div>
-          <p>© 2024 TravelLink. All rights reserved.</p>
+          <div className="font-serif text-2xl font-bold text-foreground mb-4">VACAPP</div>
+          <p>© 2024 VACAPP. All rights reserved.</p>
         </div>
       </footer>
     </div>

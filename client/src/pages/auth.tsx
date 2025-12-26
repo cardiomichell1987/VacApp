@@ -22,7 +22,7 @@ export default function Auth() {
             <CardDescription>
               {isLogin 
                 ? "Enter your credentials to access your account." 
-                : "Join TravelLink to book faster and earn rewards."}
+                : "Join VACAPP to book faster and earn rewards."}
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">

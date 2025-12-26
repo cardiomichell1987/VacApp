@@ -22,7 +22,7 @@ export function Navbar() {
           <a className="flex items-center gap-2">
             <Plane className="h-6 w-6 text-primary rotate-[-45deg]" />
             <span className="font-serif text-2xl font-bold tracking-tighter text-foreground">
-              TravelLink
+              VACAPP
             </span>
           </a>
         </Link>
