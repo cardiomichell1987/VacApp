@@ -1,57 +1,58 @@
 export const featuredDeals = [
   {
-    id: "1",
-    title: "Luxury Maldives Overwater Villa Escape",
-    location: "Maldives",
-    price: 2499,
-    originalPrice: 3200,
+    id: "pc-1",
+    title: "Eden Roc at Cap Cana",
+    location: "Punta Cana, República Dominicana",
+    price: 850,
+    originalPrice: 1200,
     rating: 4.9,
-    image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1000&auto=format&fit=crop",
-    duration: "7 Days",
-    commission: 250
-  },
-  {
-    id: "2",
-    title: "Santorini Sunset & Wine Tour Package",
-    location: "Santorini, Greece",
-    price: 1899,
-    originalPrice: 2100,
-    rating: 4.8,
-    image: "https://images.unsplash.com/photo-1613395877344-13d4c79e4284?q=80&w=1000&auto=format&fit=crop",
+    image: "/attached_assets/stock_images/luxury_resort_punta__6c45b1f5.jpg",
     duration: "5 Days",
-    commission: 190
-  },
-  {
-    id: "3",
-    title: "Kyoto Cherry Blossom Cultural Experience",
-    location: "Kyoto, Japan",
-    price: 3200,
-    rating: 5.0,
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1000&auto=format&fit=crop",
-    duration: "9 Days",
-    commission: 320
-  },
-  {
-    id: "4",
-    title: "Bali Spiritual & Wellness Retreat",
-    location: "Ubud, Bali",
-    price: 1200,
-    originalPrice: 1500,
-    rating: 4.7,
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1000&auto=format&fit=crop",
-    duration: "6 Days",
     commission: 120
+  },
+  {
+    id: "sv-1",
+    title: "Barceló San Salvador Luxury Stay",
+    location: "San Salvador, El Salvador",
+    price: 450,
+    originalPrice: 600,
+    rating: 4.8,
+    image: "/attached_assets/stock_images/luxury_hotel_san_sal_d7cfb2d8.jpg",
+    duration: "3 Days",
+    commission: 65
+  },
+  {
+    id: "mx-1",
+    title: "Rosewood Mayakoba Riviera Maya",
+    location: "Riviera Maya, México",
+    price: 980,
+    originalPrice: 1350,
+    rating: 5.0,
+    image: "/attached_assets/stock_images/luxury_beachfront_re_67263b51.jpg",
+    duration: "6 Days",
+    commission: 150
+  },
+  {
+    id: "ge-1",
+    title: "Le Méridien Batumi Waterfront",
+    location: "Batumi, Georgia",
+    price: 520,
+    originalPrice: 750,
+    rating: 4.7,
+    image: "/attached_assets/stock_images/luxury_high-rise_hot_0183f8c8.jpg",
+    duration: "4 Days",
+    commission: 80
   }
 ];
 
 export const flights = [
   {
     id: "f1",
-    airline: "Emirates",
+    airline: "Avianca",
     from: "NYC",
-    to: "DXB",
-    price: 850,
-    duration: "12h 30m",
+    to: "PUJ",
+    price: 450,
+    duration: "4h 15m",
     image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1000&auto=format&fit=crop"
   }
 ];
